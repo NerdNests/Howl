@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+/* 60% mocha, 30% champagne gold, 10% burnt amber */
+@theme {
+  --color-mocha: #3b2a22;
+  --color-mocha-deep: #2b1e18;
+  --color-mocha-soft: #533a2d;
+  --color-gold: #e6cfa3;
+  --color-gold-soft: #dfc491;
+  --color-amber: #a94c10;
+  --color-amber-deep: #8c3d0a;
+  --color-amber-bright: #e07b2f;
+  --color-ivory: #f8efe0;
+  --font-display: "Italiana", serif;
+  --font-sans: "Jost Variable", system-ui, sans-serif;
+}
+
+@custom-variant short (@media (max-height: 560px));
+
+@utility wrap {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+body {
+  background: var(--color-mocha);
+  color: var(--color-ivory);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+button { cursor: pointer; }
+::selection { background: var(--color-amber); color: var(--color-ivory); }
+:focus-visible { outline: 2px solid var(--color-amber-bright); outline-offset: 4px; }
